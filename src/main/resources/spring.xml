@@ -8,4 +8,11 @@
     <bean id="dev" class="org.example.Dev">
     </bean>
 
+    <bean id="dev1" class="org.example.Dev">
+    </bean>
+
+    <bean id="lap" class="org.example.Laptop">
+    </bean>
+
+
 </beans>
